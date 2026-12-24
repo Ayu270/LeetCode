@@ -133,6 +133,7 @@ A collection of random LeetCode questions
 | [0171-excel-sheet-column-number](https://github.com/Ayu270/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/Ayu270/LeetCode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Ayu270/LeetCode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Ayu270/LeetCode/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/Ayu270/LeetCode/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Ayu270/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/Ayu270/LeetCode/tree/master/0836-rectangle-overlap) |
@@ -560,6 +561,7 @@ A collection of random LeetCode questions
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Ayu270/LeetCode/tree/master/0319-bulb-switcher) |
 | [2533-bitwise-xor-of-all-pairings](https://github.com/ayush27coder/LeetCode/tree/master/2533-bitwise-xor-of-all-pairings) |
 ## Breadth-First Search
 |  |
