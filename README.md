@@ -840,6 +840,7 @@ A collection of random LeetCode questions
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Ayu270/LeetCode/tree/master/1791-find-center-of-star-graph) |
 | [3310-remove-methods-from-project](https://github.com/Ayu270/LeetCode/tree/master/3310-remove-methods-from-project) |
 ## Queue
 |  |
