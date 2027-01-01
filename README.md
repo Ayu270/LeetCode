@@ -245,6 +245,7 @@ A collection of random LeetCode questions
 | [0035-search-insert-position](https://github.com/ayush27coder/LeetCode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/ayush27coder/LeetCode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Ayu270/LeetCode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Ayu270/LeetCode/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Ayu270/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ayu270/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/Ayu270/LeetCode/tree/master/0704-binary-search) |
@@ -881,4 +882,8 @@ A collection of random LeetCode questions
 | ------- |
 | [0836-rectangle-overlap](https://github.com/Ayu270/LeetCode/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Ayu270/LeetCode/tree/master/1401-circle-and-rectangle-overlapping) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ayu270/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
